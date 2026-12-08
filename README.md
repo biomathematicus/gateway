@@ -1,8 +1,6 @@
 # Gateway
 
-Source code of the study *A Calculus Gradient: Child Poverty, Mathematics
-Preparation, and First-Year College Performance at a Hispanic-Serving
-University*.
+Source code of the study *Before the Pandemic and Generative AI: Child Poverty, Mathematics Preparation and First-Year College Performance. A Baseline *.
 
 The study relates the child poverty of school districts to the courses
 their high schools enroll students in, links the entrants of one public
